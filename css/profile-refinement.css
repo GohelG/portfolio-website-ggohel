@@ -1,0 +1,25 @@
+/* Focused About + Contact refinement */
+.bio-grid>div:first-child{max-width:670px}
+.bio-grid>div:first-child .eyebrow{display:block;margin-bottom:20px}
+.bio-grid>div:first-child p{margin-bottom:19px;line-height:1.84}
+.bio-grid>div:first-child .buttons{margin-top:27px}
+.career-timeline .timeline-entry{grid-template-columns:165px minmax(0,1fr);align-items:start;gap:34px}
+.career-timeline .timeline-entry strong{font-size:13px;letter-spacing:.015em}
+.career-timeline .timeline-entry h3{margin-bottom:10px}
+.career-timeline .timeline-entry p{max-width:720px}
+.career-employer{display:block;font-size:12px;color:#819084;margin-top:13px}
+.contact-grid{grid-template-columns:minmax(0,1.25fr) minmax(260px,.75fr);gap:clamp(44px,6vw,95px)}
+.contact-title{font-size:clamp(44px,4.7vw,69px);line-height:1.02;margin:22px 0 22px;letter-spacing:-.05em}
+.contact-title em{font-weight:400;color:var(--forest)}
+.contact-copy{max-width:550px;font-size:15px;line-height:1.8}
+.email-card{display:flex;align-items:center;gap:17px;width:100%;max-width:600px;margin-top:31px;padding:20px 22px;background:#eff2e9;border:1px solid #d6e0d4;border-radius:6px}
+.email-icon{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;flex:none;background:#dbe8d9;color:#315844;font-size:22px}
+.email-content{min-width:0;flex:1}
+.email-label{display:block;font:600 10px/1.5 "DM Sans",sans-serif;letter-spacing:.12em;color:#6f8172;margin-bottom:5px}
+.email-address{font:600 clamp(13px,1.4vw,18px)/1.35 "DM Sans",Arial,sans-serif;letter-spacing:-.02em;display:block;overflow-wrap:anywhere;color:#294838;text-decoration:none}
+.email-address:hover{text-decoration:underline}
+.email-arrow{font-size:23px;color:#4f7059}
+.contact-actions{margin-top:26px;gap:11px}
+.contact-location{margin-top:22px;font-size:13px;color:#7b867c}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr;gap:55px}.email-card{max-width:650px}.email-address{font-size:17px}}
+@media(max-width:740px){.career-timeline .timeline-entry{grid-template-columns:1fr;gap:9px}.career-timeline .timeline-entry strong{margin-bottom:3px}.contact-title{font-size:clamp(44px,10vw,60px)}.email-card{padding:16px 14px;gap:11px}.email-icon{width:39px;height:39px;font-size:19px}.email-address{font-size:clamp(13px,3.6vw,17px)}.email-arrow{font-size:18px}.contact-actions{flex-direction:column;align-items:flex-start}}
