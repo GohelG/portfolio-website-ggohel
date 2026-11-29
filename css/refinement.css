@@ -1,0 +1,96 @@
+/* Portfolio design refinement — based on heydamir/unslop (CC BY 4.0).
+   Quiet operations-console typography, measured spacing, vivid 3D content. */
+:root{--mint:#a5e5c9;--muted:#acb8c5;--line:rgba(224,235,241,.12)}
+html{scroll-padding-top:80px}
+body{background:#0b1016;color:#eaf0f2;-webkit-font-smoothing:antialiased}
+:focus-visible{outline:2px solid var(--mint);outline-offset:4px}
+.noise{opacity:.045}
+.cursor-glow{display:none!important}
+.nav{height:80px;background:rgba(10,16,22,.88);backdrop-filter:blur(12px);border-bottom-color:rgba(224,235,241,.1)}
+.wordmark{font-size:20px;letter-spacing:-.035em}
+.wordmark-muted{font-size:11px;letter-spacing:.04em}
+.logo-orb{width:15px;height:15px;border-width:1px;box-shadow:none}
+.nav-links{gap:30px}
+.nav-links a{font-size:14px;color:#bdc9d1}
+.nav-links a:hover,.nav-links a.active{color:#fff}
+.nav-cta{font-size:12px;letter-spacing:.02em;text-transform:none}
+.hero{background:#0b1016;min-height:740px}
+.hero-vignette{background:linear-gradient(90deg,#0b1016 0%,rgba(11,16,22,.97) 23%,rgba(11,16,22,.65) 52%,rgba(11,16,22,.07) 100%),linear-gradient(0deg,#0b1016,transparent 22%)}
+.hero-inner{padding-top:140px;max-width:1460px}
+.hero-title{font-size:clamp(64px,7.3vw,116px);line-height:1.03;letter-spacing:-.06em;font-weight:500;margin:24px 0}
+.hero-sub{font-size:17px;line-height:1.7;color:#c0cbd3}
+.eyebrow,.section-kicker,.vertical-tag,.scene-label,.hero-bottom{letter-spacing:.055em}
+.eyebrow{font-size:12px;color:#b4dcc6;font-weight:500}
+.pulse{animation:none;box-shadow:none}
+.button{border-radius:7px;font-size:12px;letter-spacing:.02em;padding:0 22px}
+.button.primary{background:#edf1ee;color:#0b1411}
+.button.ghost{border-color:rgba(229,236,239,.3)}
+.button:hover{transform:translateY(-2px)}
+.hero-actions{margin-top:28px}
+.hero-bottom{color:#a4b1bc;font-size:11px}
+.hero-aside .scene-label{color:#bdc5cc}
+.marquee{height:68px;background:#a5e5c9}
+.marquee-track{gap:40px;animation-duration:55s}
+.marquee-track span{font-weight:500;font-size:13px;letter-spacing:.03em}
+.marquee-track span:after{content:"·";margin-left:40px;font-size:18px}
+.section{padding:112px clamp(24px,7vw,112px)}
+.section-kicker{font-size:12px;color:#aebcc7;margin-bottom:56px}
+.display{font-size:clamp(54px,6.6vw,104px);font-weight:500;letter-spacing:-.06em;line-height:1.03}
+.intro-text p,.rich-text p{color:#b7c3cc;font-size:17px;line-height:1.78}
+.metrics{margin-top:80px}
+.metric strong{font-weight:500;font-variant-numeric:tabular-nums}
+.services{background:#101820}
+.service-grid{gap:12px}
+.service-card{background:#151e27;border-color:rgba(224,235,241,.1);padding:26px;min-height:365px;border-radius:12px;box-shadow:none}
+.service-card:hover{border-color:rgba(229,236,239,.35)}
+.service-card h3{font-weight:500;font-size:24px}
+.service-card p{color:#b6c0ca;font-size:15px}
+.service-icon{font-size:40px;opacity:.85}
+.project-panel{background:#141c25;border-radius:12px;border-color:rgba(224,235,241,.12)}
+.project-detail{padding:56px 48px}
+.project-detail h3{font-weight:500;font-size:clamp(32px,3.5vw,54px)}
+.project-detail p{color:#b5c1ca}
+.project-art{background:#101a24}
+.orb-art{box-shadow:none;background:radial-gradient(circle at 35% 30%,#b6e5d9,#44797b 30%,#172630 65%,#101820)}
+.statement-glow{display:none}
+.statement h2{font-weight:500}
+.footer{background:#111b24}
+.footer h2{font-weight:500}
+.page-hero{background:#0d151c;min-height:570px}
+.page-hero:after{box-shadow:none;border-color:rgba(224,235,241,.11)}
+.page-hero .lead{color:#becbd2}
+.skill-group,.contact-card{background:#151e27;border-color:rgba(224,235,241,.1);border-radius:12px}
+.skill-group h3{font-weight:500}
+.contact-links a strong{font-weight:500}
+.profile-portrait-frame{background:radial-gradient(circle at 50% 55%,rgba(80,138,135,.2),transparent 70%);border-color:rgba(224,235,241,.16);box-shadow:none}
+.profile-portrait-frame:before{border-color:rgba(224,235,241,.2)}
+.profile-portrait-frame img{filter:drop-shadow(0 12px 24px rgba(0,0,0,.28))}
+.profile-portrait figcaption{letter-spacing:.055em;font-size:12px}
+.profile-portrait figcaption span{letter-spacing:.04em;color:#accfbd}
+@media(max-width:1100px){
+ .hero-inner{padding-top:140px}
+ .hero-title{font-size:clamp(58px,7.5vw,95px)}
+ .home-portrait{width:clamp(170px,20vw,240px);right:4vw}
+}
+@media(max-width:720px){
+ .nav{height:72px}
+ .nav-links{background:#121c25}
+ .hero:has(.home-portrait){height:auto;max-height:none;min-height:790px}
+ .hero:has(.home-portrait) .hero-inner{padding:112px 6vw 104px;gap:20px}
+ .hero-title{font-size:clamp(53px,12vw,76px)}
+ .hero-sub{font-size:15px}
+ .home-portrait{width:min(66vw,245px);margin:8px auto 0}
+ .page-hero{padding:92px 6vw 80px}
+ .about-portrait{width:min(72vw,270px)}
+ .section{padding:84px 6vw}
+ .section-kicker{margin-bottom:40px}
+ .project-detail{padding:36px 28px}
+ .footer{padding:72px 6vw 30px}
+ .service-grid{grid-template-columns:1fr}
+ .marquee{height:60px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .profile-portrait-frame img,.marquee-track,.orb-art{animation:none}
+ .service-card,.button{transition:none}
+}
