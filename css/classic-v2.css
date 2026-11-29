@@ -1,0 +1,66 @@
+/* Classic Portfolio V2 — distinctive editorial presentation */
+:root{--paper:#f6f4ee;--forest:#304e43;--ink:#26342e;--border:#d9dbd2}
+body{background:var(--paper)}
+.nav{position:sticky;top:0;backdrop-filter:blur(14px);background:rgba(246,244,238,.94)}
+.brand-mark{font-family:Georgia,serif;background:#304e43}
+.hero{padding-top:96px;padding-bottom:108px}
+.hero-grid{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(52px,7vw,112px)}
+.hero h1{font-size:clamp(74px,7.4vw,116px);letter-spacing:-.065em;line-height:.91}
+.hero .lead{max-width:510px}
+.scene{background:#132820;box-shadow:12px 12px 0 #dfe7dc}
+.scene-label{font-size:10px;letter-spacing:.11em}
+.portrait{right:-27px;bottom:-4px}
+.portrait-frame{background:#e9e6dd}
+.section-head h2{letter-spacing:-.055em}
+.work-card,.work-row{border-color:#d5d9d0}
+.work-card:hover{box-shadow:0 15px 40px rgba(27,49,33,.07);transform:translateY(-2px)}
+.work-art{background:#e2e9e1}
+.work-info h3{line-height:1.08}
+.work-info p{line-height:1.75}
+.work-art.dark{background:#1e3b31}
+.work-art.sand{background:#e9e6db}
+.work-art.blue{background:#dce7e8}
+.case-visual{display:flex;flex-direction:column;gap:12px;width:86%;max-width:500px;z-index:1}
+.case-title{font:500 11px/1.2 "DM Sans",sans-serif;letter-spacing:.09em;color:#d1e3d5}
+.case-flow{display:grid;grid-template-columns:1fr 18px 1fr 18px 1fr;align-items:center;gap:8px}
+.case-node{min-width:0;background:#f1f5ef;color:#284537;border:1px solid rgba(61,98,72,.35);padding:14px 5px;text-align:center;border-radius:2px;font:600 12px/1.35 "DM Sans",sans-serif}
+.case-node small{display:block;font-size:9px;font-weight:400;color:#687c71;margin-top:4px}
+.case-arrow{color:#b5d6bc;text-align:center;font-size:17px}
+.case-status{font:400 10px/1.5 "DM Sans",sans-serif;color:#bdd8c5;letter-spacing:.06em}
+.work-art.sand .case-title,.work-art.blue .case-title{color:#426154}
+.work-art.sand .case-status,.work-art.blue .case-status{color:#607c70}
+.work-art.sand .case-arrow,.work-art.blue .case-arrow{color:#48685c}
+.work-art.sand .case-node,.work-art.blue .case-node{background:rgba(255,255,255,.72)}
+.work-card:not(.main) .case-node{font-size:10px;padding:12px 3px}
+.work-card:not(.main) .case-flow{gap:4px;grid-template-columns:1fr 12px 1fr 12px 1fr}
+.work-card:not(.main) .case-arrow{font-size:12px}
+.work-card:not(.main) .case-visual{width:90%}
+.project-outcomes{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 21px}
+.project-outcomes span{padding:5px 9px;background:#f0f2eb;border:1px solid #e1e6db;font-size:11px;color:#4d6457}
+.feature-strip{background:#f0f1e9;border-top:1px solid #dbe1d5;border-bottom:1px solid #dbe1d5}
+.feature-strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:35px;padding-top:35px;padding-bottom:35px}
+.feature-strip article{border-left:1px solid #cbd6c9;padding-left:22px}
+.feature-strip strong{display:block;font:500 24px/1.1 "Cormorant Garamond",Georgia,serif;color:#2c4c3a}
+.feature-strip p{font-size:13px;line-height:1.65;color:#68796c;margin:12px 0 0}
+.journey-v2{background:#e8ebe2}
+.journey-v2 .section-head{margin-bottom:55px}
+.journey-list{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;position:relative}
+.journey-phase{background:#f9f9f5;border-top:3px solid #8da996;min-height:255px;padding:29px 27px}
+.journey-phase:first-child{border-color:#9aab9d}
+.journey-phase:nth-child(2){border-color:#6d9580}
+.journey-phase:last-child{border-color:#355a43}
+.journey-phase small{font-size:11px;letter-spacing:.08em;color:#69806f}
+.journey-phase h3{font-size:37px;line-height:1.05;margin:24px 0 13px}
+.journey-phase p{font-size:14px;color:#69756c;margin:0}
+.case-intro{padding:38px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);display:grid;grid-template-columns:220px 1fr;gap:42px}
+.case-intro p{margin:0;max-width:690px;color:#647168;line-height:1.85}
+.case-summary{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.case-summary span{font-size:11px;border:1px solid #d4ddd2;padding:6px 10px;color:#4b6a55}
+.case-details{border-top:1px solid #e1e7de;padding-top:20px;margin-top:28px}
+.case-details strong{font:600 12px "DM Sans",sans-serif;color:#355a44}
+.case-details p{margin:10px 0 0!important;font-size:13px!important}
+.journey-phase,.case-node,.work-card,.btn{transition:border-color .22s,transform .22s}
+@media(max-width:1000px){.hero-grid{gap:30px}.hero h1{font-size:clamp(66px,7vw,87px)}.portrait{right:-8px}.case-flow{gap:4px}.case-node{font-size:10px}.feature-strip .wrap{gap:18px}}
+@media(max-width:740px){.hero{padding-top:62px;padding-bottom:70px}.hero-grid{grid-template-columns:1fr;gap:38px}.hero h1{font-size:clamp(64px,12vw,90px)}.scene{box-shadow:8px 8px 0 #dfe7dc}.feature-strip .wrap{grid-template-columns:1fr;gap:20px;padding-top:27px;padding-bottom:27px}.journey-list{grid-template-columns:1fr}.journey-phase{min-height:0;padding:25px}.journey-phase h3{margin:12px 0 10px;font-size:34px}.case-intro{grid-template-columns:1fr;gap:16px}.case-node{font-size:10px}.case-flow{gap:4px}.portrait{right:0}}
+@media(max-width:420px){.case-visual{width:96%}.case-node{padding:9px 3px;font-size:9px}.case-node small{font-size:8px}.hero h1{font-size:clamp(56px,13vw,68px)}}
+@media(prefers-reduced-motion:reduce){.work-card,.journey-phase,.case-node{transition:none}}
